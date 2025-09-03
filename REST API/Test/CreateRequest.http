@@ -1,0 +1,14 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+POST http://localhost:5037/api/warehouse
+Content-Type: application/json
+
+{
+  "typ": "Laptop",
+  "marka": "Lenovo",
+  "nazwa": "IdeaPad 5",
+  "cena": 3500.50,
+  "cenaZakupu": 3200.00,
+  "ilosc": 10,
+  "dataZakupu": "2025-08-24T00:00:00",
+  "dostawca": "MediaMarkt"
+}
